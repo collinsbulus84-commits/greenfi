@@ -1,4 +1,3 @@
-
 GreenFi is a blockchain-based crowdfunding platform that enables investors to fund controlled environment agriculture (greenhouse farming) projects through tokenization. The platform allows greenhouse operators to raise capital while providing investors with tradeable tokens representing ownership shares in greenhouse operations.
 
 ## 🌱 Project Overview
